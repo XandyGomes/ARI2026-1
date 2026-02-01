@@ -1,0 +1,36 @@
+Qual é o objetivo principal da unidade curricular 'Arquitetura de Redes com IoT'?,"Desenvolver capacidades para utilizar serviços de redes locais e industriais, para aplicações em nuvens públicas e privadas."
+Qual capacidade básica se refere à identificação das diferentes estruturas e arranjos de uma rede de computadores?,Identificar as topologias empregadas nas redes de computadores.
+Qual capacidade básica envolve a compreensão do modelo TCP/IP e sua função na comunicação entre sistemas?,Identificar modelos e protocolo TCP/IP de rede e suas aplicações na comunicação entre sistemas computacionais.
+A capacidade de 'Utilizar ativos e passivos' refere-se aos componentes que compõem o quê?,Uma rede de computadores.
+"No contexto da Internet das Coisas, qual capacidade básica é necessária para ser aplicada?",Aplicar arquitetura de hardware em IoT.
+"Qual capacidade básica é desenvolvida para configurar serviços como FTP, HTTP e RDP?",Configurar os tipos de serviços fundamentais de redes.
+"Cite uma das capacidades socioemocionais a serem desenvolvidas no curso, relacionada ao gerenciamento pessoal.",Demonstrar autogestão.
+Qual capacidade socioemocional está relacionada à habilidade de analisar e interpretar informações de forma lógica?,Demonstrar pensamento analítico.
+A capacidade de reconhecer e gerir as próprias emoções e as dos outros é chamada de _____.,Demonstrar inteligência emocional.
+Qual capacidade socioemocional se refere à iniciativa e capacidade de realizar tarefas de forma independente?,Demonstrar autonomia.
+Que tipo de arquitetura de rede é caracterizada por um servidor central que atende às requisições de múltiplos clientes?,Rede Cliente-Servidor.
+Como é chamada a arquitetura de rede onde todos os computadores são iguais (pares) e podem atuar tanto como cliente quanto como servidor?,Rede Peer-to-Peer (P2P).
+"Qual arquitetura de rede é organizada de forma hierárquica, também sendo conhecida como 'Rede em Árvore'?",Rede em Árvore (Hierárquica).
+"Em qual tipo de arquitetura de rede os nós são conectados em um circuito fechado, passando os dados em uma única direção?",Rede em Anel (Ring).
+Qual topologia de rede oferece alta redundância conectando cada nó a vários outros nós na rede?,Rede em Malha (Mesh).
+Cite os dois principais meios de transmissão de dados listados no plano de curso.,Cabeado e sem fio.
+"Além do endereçamento IPv4, qual outra versão do protocolo de endereçamento de internet é abordada no curso?",Endereçamento de IPv6.
+"No contexto do protocolo TCP/IP, o que é utilizado para identificar os diferentes serviços e aplicações em execução em um dispositivo de rede?",Portas.
+O que significa a sigla MQTT?,Message Queuing Telemetry Transport.
+"Qual é a principal aplicação do protocolo MQTT, conforme o plano de curso?","É um protocolo de mensagens leve, ideal para aplicações de IoT (Internet das Coisas)."
+Qual equipamento de rede é usado para interconectar diferentes redes e encaminhar pacotes de dados entre elas?,Roteador.
+Que equipamento de rede opera na camada de enlace de dados para conectar dispositivos na mesma rede local (LAN)?,Switch.
+Qual dispositivo é utilizado para fornecer conectividade a uma rede sem fio?,Access Point.
+"Que equipamento de rede atua como um ponto de conexão entre uma rede local e uma rede externa, como a internet?",Gateway.
+Um _____ é um dispositivo de segurança de rede que monitora e filtra o tráfego de rede com base em um conjunto de regras de segurança.,Firewall.
+O que significa o termo I/O no contexto de arquitetura de hardware IoT?,Inputs e Outputs (Entradas e Saídas).
+Quais componentes de hardware em um dispositivo IoT são responsáveis por coletar dados do ambiente físico?,Sensores.
+"Qual componente da arquitetura de hardware IoT é considerado o 'cérebro' do dispositivo, executando as instruções?",Processadores.
+"No hardware IoT, qual a diferença entre 'Memórias' e 'Armazenamento'?","Memórias são tipicamente para armazenamento volátil (temporário), enquanto Armazenamento é para dados não voláteis (permanentes)."
+Qual protocolo de serviço de rede é especificamente projetado para a transferência de arquivos?,FTP (File Transfer Protocol).
+Qual protocolo é a base para a navegação na web e possui uma versão segura que criptografa os dados?,HTTP/HTTPS (Hypertext Transfer Protocol/Seguro).
+Que protocolo permite que um usuário acesse e controle a área de trabalho de um computador remotamente?,RDP (Remote Desktop Protocol).
+Qual estratégia de aprendizagem é recomendada para a trilha de Jogos e Dev nesta unidade curricular?,"Construir uma situação de aprendizagem que aborde implementar protocolos, resolver problemas de segurança, otimizar desempenho e conectar redes."
+Qual o propósito de propor situações desafiadoras de modo gradativo durante o curso?,Permitir que o aluno aplique o conhecimento adquirido de forma autônoma.
+A qual módulo do curso de Técnico em Desenvolvimento de Sistemas pertence a unidade 'Arquitetura de Redes com IoT'?,Módulo Básico.
+Qual a carga horária total da unidade curricular 'Arquitetura de Redes com IoT'?,75 horas.

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards - Arquitetura de Redes com IoT</title>
+    <meta name="description"
+        content="Estude Arquitetura de Redes e IoT com este sistema de flashcards moderno e interativo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- HTML2Canvas for card downloading -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Landing Page Section -->
+        <section id="landing-page" class="landing-page">
+            <div class="landing-content">
+                <header class="landing-header">
+                    <h1 class="main-title">Cartões de Perguntas e Respostas para o desenvolvimento das Capacidades
+                        Básicas e das Capacidades Socioemocionais na disciplina de Arquitetura e Redes com IoT</h1>
+                </header>
+
+                <div class="professors-list">
+                    <h3>Corpo Docente</h3>
+                    <ul>
+                        <li><i data-lucide="user"></i> Prof. Me. Alexandre Gomes</li>
+                        <li><i data-lucide="user"></i> Prof. Esp. Adriano Donisete</li>
+                        <li><i data-lucide="user"></i> Prof. Esp. Euller Ferreira</li>
+                    </ul>
+                </div>
+
+                <div class="start-action">
+                    <button id="start-btn" class="btn-start">
+                        Começar Estudo
+                        <i data-lucide="play"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Animated background elements for landing -->
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </section>
+
+        <!-- Flashcard Main Content (Initially Hidden) -->
+        <main class="flashcard-section hidden" id="main-content">
+            <div class="card-stack">
+                <div class="card" id="flashcard">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <p id="question-text">Carregando pergunta...</p>
+                            <span class="hint">Clique para ver a resposta</span>
+                        </div>
+                        <div class="card-back">
+                            <p id="answer-text">Carregando resposta...</p>
+                            <div class="card-actions">
+                                <button class="btn-explain">
+                                    <i data-lucide="sparkles"></i>
+                                    Explicar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Stack visual elements -->
+                <div class="card-decoration decoration-1"></div>
+                <div class="card-decoration decoration-2"></div>
+            </div>
+
+            <div class="controls">
+                <button id="prev-btn" class="nav-btn" aria-label="Anterior">
+                    <i data-lucide="arrow-left"></i>
+                </button>
+                <button id="next-btn" class="nav-btn" aria-label="Próximo">
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+        </main>
+
+        <footer class="bottom-bar hidden" id="bottom-bar">
+            <div class="bottom-controls">
+                <button id="shuffle-btn" class="icon-btn" title="Embaralhar">
+                    <i data-lucide="rotate-ccw"></i>
+                </button>
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="counter" class="counter">0 / 0 cartões</span>
+                </div>
+                <button id="download-btn" class="icon-btn" title="Baixar">
+                    <i data-lucide="download"></i>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
